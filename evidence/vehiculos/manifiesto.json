@@ -1,0 +1,541 @@
+{
+  "id": "subject-vehiculos.manifiesto",
+  "ruta": "GET /manifest",
+  "esperado": "200 y `subject-vehiculos`",
+  "muta": "no",
+  "via": "app :3218",
+  "status": 200,
+  "ms": 0,
+  "body": {
+    "id": "SUBJECT-vehiculos",
+    "technicalId": "subject-vehiculos",
+    "name": "Vehículos",
+    "version": "0.16.9",
+    "image": "ghcr.io/opus-perpetuus/subject-vehiculos:0.16.9",
+    "compat": {
+      "nox": ">=0.5.0",
+      "kit": "^0.5.0"
+    },
+    "api": {
+      "basePath": "/",
+      "port": 3000,
+      "healthPath": "/health"
+    },
+    "permissions": [
+      {
+        "id": "subject.vehiculos.vehicle.read",
+        "label": "Ver Vehículos"
+      },
+      {
+        "id": "subject.vehiculos.vehicle.write",
+        "label": "Editar Vehículos"
+      },
+      {
+        "id": "subject.vehiculos.plantilla-revision.read",
+        "label": "Ver Plantillas de revisión"
+      },
+      {
+        "id": "subject.vehiculos.plantilla-revision.write",
+        "label": "Editar Plantillas de revisión"
+      },
+      {
+        "id": "subject.vehiculos.bitacora.read",
+        "label": "Ver Bitácoras de revisión"
+      },
+      {
+        "id": "subject.vehiculos.bitacora.write",
+        "label": "Editar Bitácoras de revisión"
+      },
+      {
+        "id": "subject.vehiculos.envio-revision.read",
+        "label": "Ver Envíos a revisión"
+      },
+      {
+        "id": "subject.vehiculos.envio-revision.write",
+        "label": "Editar Envíos a revisión"
+      },
+      {
+        "id": "subject.vehiculos.falla.read",
+        "label": "Ver Fallas"
+      },
+      {
+        "id": "subject.vehiculos.falla.write",
+        "label": "Editar Fallas"
+      },
+      {
+        "id": "subject.vehiculos.mantenimiento-correctivo.read",
+        "label": "Ver Reparaciones (mantenimientos correctivos)"
+      },
+      {
+        "id": "subject.vehiculos.mantenimiento-correctivo.write",
+        "label": "Editar Reparaciones (mantenimientos correctivos)"
+      },
+      {
+        "id": "subject.vehiculos.mantenimiento-preventivo.read",
+        "label": "Ver Mantenimientos preventivos"
+      },
+      {
+        "id": "subject.vehiculos.mantenimiento-preventivo.write",
+        "label": "Editar Mantenimientos preventivos"
+      },
+      {
+        "id": "subject.vehiculos.servicio-programado.read",
+        "label": "Ver Servicios programados"
+      },
+      {
+        "id": "subject.vehiculos.servicio-programado.write",
+        "label": "Editar Servicios programados"
+      },
+      {
+        "id": "subject.vehiculos.lectura-uso.read",
+        "label": "Ver Lecturas de uso"
+      },
+      {
+        "id": "subject.vehiculos.lectura-uso.write",
+        "label": "Editar Lecturas de uso"
+      },
+      {
+        "id": "subject.vehiculos.carga-combustible.read",
+        "label": "Ver Cargas de combustible"
+      },
+      {
+        "id": "subject.vehiculos.carga-combustible.write",
+        "label": "Editar Cargas de combustible"
+      },
+      {
+        "id": "subject.vehiculos.documento-vehiculo.read",
+        "label": "Ver Documentos del vehículo"
+      },
+      {
+        "id": "subject.vehiculos.documento-vehiculo.write",
+        "label": "Editar Documentos del vehículo"
+      }
+    ],
+    "menu": [
+      {
+        "id": "vehiculos.root",
+        "label": "Vehículos",
+        "order": 0,
+        "children": [
+          {
+            "id": "vehiculos.vehicle",
+            "label": "Registro de vehículos",
+            "pageId": "vehiculos.vehicle",
+            "order": 10,
+            "path": "padron-vehiculos",
+            "permission": "subject.vehiculos.vehicle.read",
+            "icon": "fa-bus"
+          },
+          {
+            "id": "vehiculos.reporte-flota",
+            "label": "Costos por vehículo",
+            "pageId": "vehiculos.reporte-flota",
+            "order": 90,
+            "path": "costos-flota",
+            "permission": "subject.vehiculos.vehicle.read",
+            "icon": "currency"
+          },
+          {
+            "id": "vehiculos.plantilla-revision",
+            "label": "Plantillas de revisión",
+            "pageId": "vehiculos.plantilla-revision",
+            "order": 20,
+            "path": "plantilla-revision",
+            "permission": "subject.vehiculos.plantilla-revision.read",
+            "icon": "document"
+          },
+          {
+            "id": "vehiculos.bitacora",
+            "label": "Bitácoras de revisión",
+            "pageId": "vehiculos.bitacora",
+            "order": 30,
+            "path": "bitacora",
+            "permission": "subject.vehiculos.bitacora.read",
+            "icon": "document"
+          },
+          {
+            "id": "vehiculos.envio-revision",
+            "label": "Envíos a revisión",
+            "pageId": "vehiculos.envio-revision",
+            "order": 35,
+            "path": "envio-revision",
+            "permission": "subject.vehiculos.envio-revision.read",
+            "icon": "document"
+          },
+          {
+            "id": "vehiculos.falla",
+            "label": "Fallas",
+            "pageId": "vehiculos.falla",
+            "order": 40,
+            "path": "falla",
+            "permission": "subject.vehiculos.falla.read",
+            "icon": "document"
+          },
+          {
+            "id": "vehiculos.mantenimiento-correctivo",
+            "label": "Reparaciones (mantenimientos correctivos)",
+            "pageId": "vehiculos.mantenimiento-correctivo",
+            "order": 50,
+            "path": "mantenimiento-correctivo",
+            "permission": "subject.vehiculos.mantenimiento-correctivo.read",
+            "icon": "document"
+          },
+          {
+            "id": "vehiculos.mantenimiento-preventivo",
+            "label": "Mantenimientos preventivos",
+            "pageId": "vehiculos.mantenimiento-preventivo",
+            "order": 60,
+            "path": "mantenimiento-preventivo",
+            "permission": "subject.vehiculos.mantenimiento-preventivo.read",
+            "icon": "document"
+          },
+          {
+            "id": "vehiculos.servicio-programado",
+            "label": "Servicios programados",
+            "pageId": "vehiculos.servicio-programado",
+            "order": 70,
+            "path": "servicio-programado",
+            "permission": "subject.vehiculos.servicio-programado.read",
+            "icon": "document"
+          },
+          {
+            "id": "vehiculos.recordatorios",
+            "label": "Recordatorios",
+            "pageId": "vehiculos.recordatorios",
+            "order": 75,
+            "path": "recordatorios",
+            "permission": "subject.vehiculos.servicio-programado.read",
+            "icon": "document"
+          },
+          {
+            "id": "vehiculos.lectura-uso",
+            "label": "Lecturas de uso",
+            "pageId": "vehiculos.lectura-uso",
+            "order": 90,
+            "path": "lectura-uso",
+            "permission": "subject.vehiculos.lectura-uso.read",
+            "icon": "document"
+          },
+          {
+            "id": "vehiculos.carga-combustible",
+            "label": "Cargas de combustible",
+            "pageId": "vehiculos.carga-combustible",
+            "order": 85,
+            "path": "carga-combustible",
+            "permission": "subject.vehiculos.carga-combustible.read",
+            "icon": "document"
+          },
+          {
+            "id": "vehiculos.documento-vehiculo",
+            "label": "Documentos del vehículo",
+            "pageId": "vehiculos.documento-vehiculo",
+            "order": 100,
+            "path": "documento-vehiculo",
+            "permission": "subject.vehiculos.documento-vehiculo.read",
+            "icon": "document"
+          }
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "id": "vehiculos.vehicle",
+        "path": "padron-vehiculos",
+        "permission": "subject.vehiculos.vehicle.read",
+        "leaf": {
+          "kind": "crud",
+          "appBase": "vehicle",
+          "icon": "fa-bus",
+          "listHeaders": {
+            "es": {
+              "placas": "Placas",
+              "name": "Nombre",
+              "numero_economico": "Número económico",
+              "marca": "Marca",
+              "modelo": "Modelo",
+              "chofer_nombre": "Chofer",
+              "estado_operativo": "Estado"
+            }
+          },
+          "permission": "subject.vehiculos.vehicle.read"
+        }
+      },
+      {
+        "id": "vehiculos.reporte-flota",
+        "path": "costos-flota",
+        "permission": "subject.vehiculos.vehicle.read",
+        "leaf": {
+          "kind": "crud",
+          "appBase": "vehicle/reporte-costos",
+          "icon": "fa-coins",
+          "listHeaders": {
+            "es": {
+              "vehiculo": "Vehículo",
+              "costo_total": "Costo total",
+              "costo_combustible": "Combustible",
+              "costo_correctivo": "Correctivo",
+              "costo_preventivo": "Preventivo",
+              "km_recorridos": "Km",
+              "costo_por_km": "Costo por km",
+              "rendimiento_km_l": "Km/l",
+              "fallas_abiertas": "Fallas abiertas",
+              "avisos_vencidos": "Vencidos"
+            }
+          },
+          "listOnly": true,
+          "permission": "subject.vehiculos.vehicle.read"
+        }
+      },
+      {
+        "id": "vehiculos.plantilla-revision",
+        "path": "plantilla-revision",
+        "permission": "subject.vehiculos.plantilla-revision.read",
+        "leaf": {
+          "kind": "crud",
+          "appBase": "plantilla-revision",
+          "icon": "fa-list-check",
+          "listHeaders": {
+            "es": {
+              "name": "Nombre",
+              "description": "Descripción"
+            }
+          },
+          "permission": "subject.vehiculos.plantilla-revision.read"
+        }
+      },
+      {
+        "id": "vehiculos.bitacora",
+        "path": "bitacora",
+        "permission": "subject.vehiculos.bitacora.read",
+        "leaf": {
+          "kind": "crud",
+          "appBase": "bitacora",
+          "icon": "fa-book-open",
+          "listHeaders": {
+            "es": {
+              "fecha": "Fecha",
+              "name": "Título",
+              "vehiculo": "Vehículo",
+              "revisada": "Revisada"
+            }
+          },
+          "permission": "subject.vehiculos.bitacora.read"
+        }
+      },
+      {
+        "id": "vehiculos.envio-revision",
+        "path": "envio-revision",
+        "permission": "subject.vehiculos.envio-revision.read",
+        "leaf": {
+          "kind": "crud",
+          "appBase": "envio-revision",
+          "icon": "fa-file-signature",
+          "listHeaders": {
+            "es": {
+              "name": "Título",
+              "modo": "Modo",
+              "usuario_nombre": "Revisor",
+              "estado": "Estado",
+              "firmado_at": "Firmado"
+            }
+          },
+          "permission": "subject.vehiculos.envio-revision.read"
+        }
+      },
+      {
+        "id": "vehiculos.falla",
+        "path": "falla",
+        "permission": "subject.vehiculos.falla.read",
+        "leaf": {
+          "kind": "crud",
+          "appBase": "falla",
+          "icon": "fa-triangle-exclamation",
+          "listHeaders": {
+            "es": {
+              "fecha": "Fecha",
+              "name": "Falla",
+              "vehiculo": "Vehículo",
+              "estado": "Estado",
+              "prioridad": "Prioridad"
+            }
+          },
+          "permission": "subject.vehiculos.falla.read"
+        }
+      },
+      {
+        "id": "vehiculos.mantenimiento-correctivo",
+        "path": "mantenimiento-correctivo",
+        "permission": "subject.vehiculos.mantenimiento-correctivo.read",
+        "leaf": {
+          "kind": "crud",
+          "appBase": "mantenimiento-correctivo",
+          "icon": "fa-wrench",
+          "listHeaders": {
+            "es": {
+              "fecha": "Fecha",
+              "name": "Trabajo",
+              "vehiculo": "Vehículo",
+              "estado": "Estado",
+              "autorizado_por": "Autorizó",
+              "costo": "Costo"
+            }
+          },
+          "permission": "subject.vehiculos.mantenimiento-correctivo.read"
+        }
+      },
+      {
+        "id": "vehiculos.mantenimiento-preventivo",
+        "path": "mantenimiento-preventivo",
+        "permission": "subject.vehiculos.mantenimiento-preventivo.read",
+        "leaf": {
+          "kind": "crud",
+          "appBase": "mantenimiento-preventivo",
+          "icon": "fa-shield-halved",
+          "listHeaders": {
+            "es": {
+              "fecha": "Fecha",
+              "name": "Trabajo",
+              "vehiculo": "Vehículo",
+              "estado": "Estado",
+              "firmante": "Revisó"
+            }
+          },
+          "permission": "subject.vehiculos.mantenimiento-preventivo.read"
+        }
+      },
+      {
+        "id": "vehiculos.servicio-programado",
+        "path": "servicio-programado",
+        "permission": "subject.vehiculos.servicio-programado.read",
+        "leaf": {
+          "kind": "crud",
+          "appBase": "servicio-programado",
+          "icon": "fa-calendar-plus",
+          "listHeaders": {
+            "es": {
+              "name": "Servicio",
+              "vehiculo": "Vehículo",
+              "proxima_fecha": "Próxima fecha",
+              "proxima_lectura": "Próxima lectura",
+              "estado": "Estado"
+            }
+          },
+          "permission": "subject.vehiculos.servicio-programado.read"
+        }
+      },
+      {
+        "id": "vehiculos.recordatorios",
+        "path": "recordatorios",
+        "permission": "subject.vehiculos.servicio-programado.read",
+        "leaf": {
+          "kind": "crud",
+          "appBase": "servicio-programado/recordatorios",
+          "icon": "fa-bell",
+          "listHeaders": {
+            "es": {
+              "estado": "Aviso",
+              "clase": "Clase",
+              "nombre": "Nombre",
+              "vehiculo": "Vehículo",
+              "proxima_fecha": "Fecha",
+              "motivo": "Motivo"
+            }
+          },
+          "listOnly": true,
+          "permission": "subject.vehiculos.servicio-programado.read"
+        }
+      },
+      {
+        "id": "vehiculos.lectura-uso",
+        "path": "lectura-uso",
+        "permission": "subject.vehiculos.lectura-uso.read",
+        "leaf": {
+          "kind": "crud",
+          "appBase": "lectura-uso",
+          "icon": "fa-gauge-high",
+          "listHeaders": {
+            "es": {
+              "fecha": "Fecha",
+              "vehiculo": "Vehículo",
+              "tipo": "Tipo",
+              "valor": "Lectura"
+            }
+          },
+          "permission": "subject.vehiculos.lectura-uso.read"
+        }
+      },
+      {
+        "id": "vehiculos.carga-combustible",
+        "path": "carga-combustible",
+        "permission": "subject.vehiculos.carga-combustible.read",
+        "leaf": {
+          "kind": "crud",
+          "appBase": "carga-combustible",
+          "icon": "fa-gas-pump",
+          "listHeaders": {
+            "es": {
+              "fecha": "Fecha",
+              "vehiculo": "Vehículo",
+              "litros": "Litros",
+              "costo": "Costo",
+              "odometro": "Odómetro",
+              "rendimiento_km_l": "km/l"
+            }
+          },
+          "permission": "subject.vehiculos.carga-combustible.read"
+        }
+      },
+      {
+        "id": "vehiculos.documento-vehiculo",
+        "path": "documento-vehiculo",
+        "permission": "subject.vehiculos.documento-vehiculo.read",
+        "leaf": {
+          "kind": "crud",
+          "appBase": "documento-vehiculo",
+          "icon": "fa-file-contract",
+          "listHeaders": {
+            "es": {
+              "name": "Documento",
+              "vehiculo": "Vehículo",
+              "tipo": "Tipo",
+              "fecha_vencimiento": "Vence",
+              "estado": "Estado"
+            }
+          },
+          "permission": "subject.vehiculos.documento-vehiculo.read"
+        }
+      }
+    ],
+    "storage": {
+      "domain": "shared-nox-postgres",
+      "files": false
+    },
+    "public": {
+      "api": [
+        {
+          "pathPrefix": "/envio-revision/publico",
+          "access": "anonymous",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        }
+      ]
+    },
+    "resources": {
+      "vehicle": "vehicle",
+      "plantilla-revision": "plantilla-revision",
+      "bitacora": "bitacora",
+      "envio-revision": "envio-revision",
+      "falla": "falla",
+      "mantenimiento-correctivo": "mantenimiento-correctivo",
+      "mantenimiento-preventivo": "mantenimiento-preventivo",
+      "servicio-programado": "servicio-programado",
+      "lectura-uso": "lectura-uso",
+      "carga-combustible": "carga-combustible",
+      "documento-vehiculo": "documento-vehiculo"
+    },
+    "manifestVersion": 1,
+    "$schema": "https://schemas.opus-perpetuus.dev/imperium/kirlet-manifest/1.0.json"
+  }
+}
