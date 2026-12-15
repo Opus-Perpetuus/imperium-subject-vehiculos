@@ -32,41 +32,41 @@ function seed(model_id: string, field_name: string, options: StatusOption[]): St
 
 /** Alineado a imperium-core state-fields.ts `vehicle.estado_operativo`. */
 export const ESTADO_OPERATIVO_OPTIONS: StatusOption[] = [
-  { value: "disponible", label: "Disponible", color: "#198754", icon: "fas fa-check" },
-  { value: "asignado", label: "Asignado", color: "#0d6efd", icon: "fas fa-user" },
-  { value: "mantenimiento", label: "Mantenimiento", color: "#ffc107", icon: "fas fa-wrench" },
-  { value: "inactivo", label: "Inactivo", color: "#dc3545", icon: "fas fa-ban" },
+  { value: "disponible", label: "Disponible", color: "#198754", icon: "check" },
+  { value: "asignado", label: "Asignado", color: "#0d6efd", icon: "person" },
+  { value: "mantenimiento", label: "Mantenimiento", color: "#ffc107", icon: "wrench" },
+  { value: "inactivo", label: "Inactivo", color: "#dc3545", icon: "ban" },
 ];
 
 export const ESTADO_ABIERTO_CERRADO_OPTIONS: StatusOption[] = [
-  { value: "abierto", label: "Abierto", color: "#ffc107", icon: "fas fa-folder-open" },
-  { value: "cerrado", label: "Cerrado", color: "#198754", icon: "fas fa-check-circle" },
+  { value: "abierto", label: "Abierto", color: "#ffc107", icon: "folder2-open" },
+  { value: "cerrado", label: "Cerrado", color: "#198754", icon: "check-circle" },
 ];
 
 export const SERVICIO_ESTADO_OPTIONS: StatusOption[] = [
-  { value: "programado", label: "Programado", color: "#0d6efd", icon: "fas fa-calendar" },
-  { value: "cumplido", label: "Cumplido", color: "#198754", icon: "fas fa-check-double" },
+  { value: "programado", label: "Programado", color: "#0d6efd", icon: "calendar" },
+  { value: "cumplido", label: "Cumplido", color: "#198754", icon: "check-all" },
 ];
 
 /** Reparación: se autoriza con firma antes de trabajarse. */
 export const REPARACION_ESTADO_OPTIONS: StatusOption[] = [
-  { value: "pendiente", label: "Pendiente", color: "#ffc107", icon: "fas fa-hourglass-half" },
-  { value: "autorizado", label: "Autorizado", color: "#0d6efd", icon: "fas fa-signature" },
-  { value: "en_proceso", label: "En proceso", color: "#fd7e14", icon: "fas fa-wrench" },
-  { value: "terminado", label: "Terminado", color: "#198754", icon: "fas fa-check-circle" },
-  { value: "cancelado", label: "Cancelado", color: "#6c757d", icon: "fas fa-ban" },
+  { value: "pendiente", label: "Pendiente", color: "#ffc107", icon: "hourglass-split" },
+  { value: "autorizado", label: "Autorizado", color: "#0d6efd", icon: "vector-pen" },
+  { value: "en_proceso", label: "En proceso", color: "#fd7e14", icon: "wrench" },
+  { value: "terminado", label: "Terminado", color: "#198754", icon: "check-circle" },
+  { value: "cancelado", label: "Cancelado", color: "#6c757d", icon: "ban" },
 ];
 
 export const MANTENIMIENTO_ESTADO_OPTIONS: StatusOption[] = [
-  { value: "pendiente", label: "Pendiente", color: "#ffc107", icon: "fas fa-hourglass-half" },
-  { value: "en_proceso", label: "En proceso", color: "#fd7e14", icon: "fas fa-wrench" },
-  { value: "terminado", label: "Terminado", color: "#198754", icon: "fas fa-check-circle" },
+  { value: "pendiente", label: "Pendiente", color: "#ffc107", icon: "hourglass-split" },
+  { value: "en_proceso", label: "En proceso", color: "#fd7e14", icon: "wrench" },
+  { value: "terminado", label: "Terminado", color: "#198754", icon: "check-circle" },
 ];
 
 export const ENVIO_REVISION_ESTADO_OPTIONS: StatusOption[] = [
-  { value: "pendiente", label: "Pendiente", color: "#ffc107", icon: "fas fa-hourglass-half" },
-  { value: "firmado", label: "Firmado", color: "#198754", icon: "fas fa-signature" },
-  { value: "cancelado", label: "Cancelado", color: "#6c757d", icon: "fas fa-ban" },
+  { value: "pendiente", label: "Pendiente", color: "#ffc107", icon: "hourglass-split" },
+  { value: "firmado", label: "Firmado", color: "#198754", icon: "vector-pen" },
+  { value: "cancelado", label: "Cancelado", color: "#6c757d", icon: "ban" },
 ];
 
 export const STATUS_OPTION_SEEDS: StatusOptionSeed[] = [

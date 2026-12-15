@@ -234,7 +234,7 @@ export const vehicle_module = define_module({
       pageId: "vehiculos.vehicle",
       path: "padron-vehiculos",
       permission: "subject.vehiculos.vehicle.read",
-      icon: "fa-bus",
+      icon: "bus-front",
     },
     {
       id: "vehiculos.reporte-flota",

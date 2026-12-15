@@ -13,7 +13,7 @@ describe("status seeds", () => {
       expect(new Set(values).size).toBe(values.length);
       expect(s.options.every((o) => o.field_name === s.status_fields?.[0])).toBe(true);
       expect(
-        s.options.every((o) => /^#[0-9a-f]{6}$/.test(o.color) && /^fas fa-[a-z0-9-]+$/.test(o.icon ?? "")),
+        s.options.every((o) => /^#[0-9a-f]{6}$/.test(o.color) && /^[a-z][a-z0-9-]*$/.test(o.icon ?? "")),
       ).toBe(true);
       expect(s.model_id.startsWith("subject-vehiculos/")).toBe(true);
     }

@@ -116,7 +116,7 @@
           "order": 10,
           "path": "padron-vehiculos",
           "permission": "subject.vehiculos.vehicle.read",
-          "icon": "fa-bus"
+          "icon": "bus-front"
         },
         {
           "id": "vehiculos.reporte-flota",
@@ -237,7 +237,7 @@
       "leaf": {
         "kind": "crud",
         "appBase": "vehicle",
-        "icon": "fa-bus",
+        "icon": "bus-front",
         "listHeaders": {
           "es": {
             "placas": "Placas",
@@ -259,7 +259,7 @@
       "leaf": {
         "kind": "crud",
         "appBase": "vehicle/reporte-costos",
-        "icon": "fa-coins",
+        "icon": "coin",
         "listHeaders": {
           "es": {
             "vehiculo": "Vehículo",
@@ -285,7 +285,7 @@
       "leaf": {
         "kind": "crud",
         "appBase": "plantilla-revision",
-        "icon": "fa-list-check",
+        "icon": "list-check",
         "listHeaders": {
           "es": {
             "name": "Nombre",
@@ -302,7 +302,7 @@
       "leaf": {
         "kind": "crud",
         "appBase": "bitacora",
-        "icon": "fa-book-open",
+        "icon": "book-half",
         "listHeaders": {
           "es": {
             "fecha": "Fecha",
@@ -321,7 +321,7 @@
       "leaf": {
         "kind": "crud",
         "appBase": "envio-revision",
-        "icon": "fa-file-signature",
+        "icon": "file-earmark-check",
         "listHeaders": {
           "es": {
             "name": "Título",
@@ -341,7 +341,7 @@
       "leaf": {
         "kind": "crud",
         "appBase": "falla",
-        "icon": "fa-triangle-exclamation",
+        "icon": "exclamation-triangle",
         "listHeaders": {
           "es": {
             "fecha": "Fecha",
@@ -361,7 +361,7 @@
       "leaf": {
         "kind": "crud",
         "appBase": "mantenimiento-correctivo",
-        "icon": "fa-wrench",
+        "icon": "wrench",
         "listHeaders": {
           "es": {
             "fecha": "Fecha",
@@ -382,7 +382,7 @@
       "leaf": {
         "kind": "crud",
         "appBase": "mantenimiento-preventivo",
-        "icon": "fa-shield-halved",
+        "icon": "shield-shaded",
         "listHeaders": {
           "es": {
             "fecha": "Fecha",
@@ -402,7 +402,7 @@
       "leaf": {
         "kind": "crud",
         "appBase": "servicio-programado",
-        "icon": "fa-calendar-plus",
+        "icon": "calendar-plus",
         "listHeaders": {
           "es": {
             "name": "Servicio",
@@ -422,7 +422,7 @@
       "leaf": {
         "kind": "crud",
         "appBase": "servicio-programado/recordatorios",
-        "icon": "fa-bell",
+        "icon": "bell",
         "listHeaders": {
           "es": {
             "estado": "Aviso",
@@ -444,7 +444,7 @@
       "leaf": {
         "kind": "crud",
         "appBase": "lectura-uso",
-        "icon": "fa-gauge-high",
+        "icon": "speedometer2",
         "listHeaders": {
           "es": {
             "fecha": "Fecha",
@@ -463,7 +463,7 @@
       "leaf": {
         "kind": "crud",
         "appBase": "carga-combustible",
-        "icon": "fa-gas-pump",
+        "icon": "fuel-pump",
         "listHeaders": {
           "es": {
             "fecha": "Fecha",
@@ -484,7 +484,7 @@
       "leaf": {
         "kind": "crud",
         "appBase": "documento-vehiculo",
-        "icon": "fa-file-contract",
+        "icon": "file-earmark-ruled",
         "listHeaders": {
           "es": {
             "name": "Documento",
